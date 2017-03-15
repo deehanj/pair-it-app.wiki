@@ -84,7 +84,7 @@ Gabe feedback: github -centered editor with collaboration tools
 
 # Codename: Fullslack, a github enabled pair programming suite
 
-##MVP
+## MVP
 
 **TextEditor**
 - Users should be able to edit at the same time
